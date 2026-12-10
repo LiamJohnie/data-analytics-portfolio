@@ -1,0 +1,17 @@
+{
+  "creator": "asaniczka",
+  "title": "Amazon Kindle Books Dataset 2023 (130K Books)",
+  "dataset_url": "https://www.kaggle.com/datasets/asaniczka/amazon-kindle-books-dataset-2023-130k-books",
+  "download_url": "https://api.kaggle.com/v1/datasets/download/asaniczka/amazon-kindle-books-dataset-2023-130k-books?datasetVersionNumber=35",
+  "version": 35,
+  "version_updated": "2024-03-27",
+  "creator_reported_collection": "October 2023",
+  "accessed": "20 October 2026",
+  "licence": "Open Data Commons Attribution License (ODC-By)",
+  "licence_url": "https://opendatacommons.org/licenses/by/1-0/",
+  "archive": "kindle_v35.zip",
+  "csv_member": "kindle_data-v2.csv",
+  "expected_archive_sha256": "8f972e18d82615078969e0ba5cb09c493fc8c88c328287d9910aaec23f4692fb",
+  "expected_csv_sha256": "1b0b92793c546c8184cdae035dd3c5ebb0c353ef39bdc4586f8940060ab279a1",
+  "limits": "Third-party scraped snapshot. Sampling, currency, zero encodings, per-row observation times and label-extraction validation are not documented in the accessible dataset card."
+}

@@ -1,0 +1,112 @@
+candidate_id,test_path,train_path,dhash_distance,thumbnail_mean_absolute_difference,visual_review,observation
+4309,DATASET/TEST/O/O_13759.jpg,DATASET/TRAIN/O/O_4600.jpg,0,0.23828125,matching composition,"Same food-peel bowl photograph, composition and watermark."
+2726,DATASET/TEST/O/O_13593.jpg,DATASET/TRAIN/O/O_4474.jpg,2,0.3430989682674408,matching composition,Same banana-peel photograph on white background.
+127,DATASET/TEST/O/O_13783.jpg,DATASET/TRAIN/O/O_4552.jpg,0,0.4654947817325592,matching composition,Same arranged orange-peel photograph.
+4498,DATASET/TEST/O/O_13816.jpg,DATASET/TRAIN/O/O_4723.jpg,1,0.486328125,matching composition,"Same fruit/vegetable-peel graphic, text and layout."
+4202,DATASET/TEST/O/O_13938.jpg,DATASET/TRAIN/O/O_4709.jpg,1,0.5491536259651184,matching composition,"Same cut vegetable, knife and composition."
+4492,DATASET/TEST/O/O_13903.jpg,DATASET/TRAIN/O/O_4986.jpg,0,0.6328125,matching composition,Same three patterned objects and dark-background composition; material and semantic label not inferred.
+4876,DATASET/TEST/O/O_13621.jpg,DATASET/TRAIN/O/O_4510.jpg,0,0.9563801884651184,matching composition,Same vegetable-peeling photograph and composition.
+4444,DATASET/TEST/O/O_13785.jpg,DATASET/TRAIN/O/O_4725.jpg,1,1.06640625,matching composition,Same peeled-potato photograph; rendering/watermark differences do not change the matching composition.
+4310,DATASET/TEST/O/O_12705.jpg,DATASET/TRAIN/O/O_5066.jpg,0,1.251953125,matching composition,"Same carrots photograph with matching roots, foliage and soil arrangement."
+2795,DATASET/TEST/O/O_13898.jpg,DATASET/TRAIN/O/O_4845.jpg,1,1.4938150644302368,matching composition,Same food-scrap graphic and matching non-English text/layout.
+11,DATASET/TEST/R/R_10604.jpg,DATASET/TRAIN/R/R_9497.jpg,3,1.53515625,visually distinct,Distinct contents: long thin implement/straw versus spoon.
+1368,DATASET/TEST/O/O_13585.jpg,DATASET/TRAIN/O/O_4465.jpg,1,1.7809244394302368,matching composition,Same mixed vegetable-peel photograph and arrangement.
+4833,DATASET/TEST/O/O_13719.jpg,DATASET/TRAIN/O/O_4689.jpg,1,2.3753254413604736,matching composition,Same peeling/vegetable photograph with matching background and tool position.
+145,DATASET/TEST/R/R_10631.jpg,DATASET/TRAIN/R/R_9496.jpg,4,2.5563151836395264,visually distinct,Distinct contents: red-striped straw/implement versus metal spoon.
+2789,DATASET/TEST/R/R_10654.jpg,DATASET/TRAIN/R/R_9593.jpg,4,2.6461589336395264,visually distinct,Distinct contents: pink decorative straw versus pale spoon.
+383,DATASET/TEST/R/R_10425.jpg,DATASET/TRAIN/R/R_3275.jpg,3,3.7106120586395264,visually distinct,Distinct contents: several straws versus tall pale stacked/product object.
+187,DATASET/TEST/R/R_10583.jpg,DATASET/TRAIN/R/R_1550.jpg,3,4.918619632720947,visually distinct,Distinct contents: cup with straw versus bottle.
+1312,DATASET/TEST/R/R_10095.jpg,DATASET/TRAIN/R/R_5412.jpg,4,5.8759765625,visually distinct,Distinct contents: curtain panel versus jar.
+75,DATASET/TEST/R/R_10665.jpg,DATASET/TRAIN/R/R_9529.jpg,4,6.7880859375,visually distinct,Distinct contents: red straw versus outlined spoon.
+129,DATASET/TEST/R/R_10151.jpg,DATASET/TRAIN/R/R_8167.jpg,4,9.0625,visually distinct,Distinct contents: curtain panel versus printed book/package.
+2380,DATASET/TEST/R/R_10101.jpg,DATASET/TRAIN/R/R_5353.jpg,3,10.806315422058105,visually distinct,Distinct contents: curtain panels versus two jars.
+1117,DATASET/TEST/R/R_10693.jpg,DATASET/TRAIN/O/O_434.jpg,3,12.29296875,visually distinct,Distinct contents: coloured straws versus lip-product tube.
+740,DATASET/TEST/R/R_10579.jpg,DATASET/TRAIN/R/R_263.jpg,4,13.697590827941895,visually distinct,Distinct contents: red bin/container versus orange-drink bottle.
+1909,DATASET/TEST/R/R_10306.jpg,DATASET/TRAIN/R/R_5210.jpg,4,13.890299797058105,visually distinct,Distinct contents: curtain panel versus four jars.
+1413,DATASET/TEST/R/R_10712.jpg,DATASET/TRAIN/O/O_8767.jpg,4,15.0791015625,visually distinct,Distinct rug/textile patterns and proportions; no repeated photographic composition established.
+1841,DATASET/TEST/R/R_10065.jpg,DATASET/TRAIN/R/R_5210.jpg,4,15.508463859558105,visually distinct,Distinct contents: curtain panel versus four jars.
+1334,DATASET/TEST/R/R_10212.jpg,DATASET/TRAIN/R/R_8167.jpg,4,16.15885353088379,visually distinct,Distinct contents: pink curtain versus printed book/package.
+1354,DATASET/TEST/R/R_10731.jpg,DATASET/TRAIN/R/R_6346.jpg,2,16.505859375,visually distinct,Distinct contents: striped straws versus envelope.
+1326,DATASET/TEST/R/R_10200.jpg,DATASET/TRAIN/R/R_9958.jpg,2,17.44889259338379,visually distinct,Distinct contents: curtained window/room versus rectangular device.
+4748,DATASET/TEST/O/O_13753.jpg,DATASET/TRAIN/O/O_4655.jpg,4,17.76334571838379,matching composition,"Same hands peeling into bowl on matching wooden slats, with framing/rendering difference."
+4474,DATASET/TEST/R/R_10131.jpg,DATASET/TRAIN/R/R_5333.jpg,3,19.88118553161621,visually distinct,Distinct contents: turquoise curtain/window versus jar.
+1341,DATASET/TEST/R/R_10524.jpg,DATASET/TRAIN/O/O_486.jpg,4,20.0341796875,visually distinct,Distinct contents: striped straws versus energy-product wrapper.
+4528,DATASET/TEST/R/R_10007.jpg,DATASET/TRAIN/R/R_1677.jpg,3,20.583984375,visually distinct,Distinct contents: curtained window versus decorated can.
+4712,DATASET/TEST/R/R_10984.jpg,DATASET/TRAIN/R/R_1633.jpg,4,20.8359375,visually distinct,Distinct contents: floral tissue package versus plain can.
+1083,DATASET/TEST/R/R_11111.jpg,DATASET/TRAIN/R/R_1781.jpg,3,20.8896484375,visually distinct,Distinct can products/photographs: Sprite versus Pepsi; matching object category alone is not duplicate evidence.
+4595,DATASET/TEST/R/R_10988.jpg,DATASET/TRAIN/R/R_6346.jpg,1,21.15852928161621,visually distinct,Distinct contents: zebra-pattern package versus plain can.
+2130,DATASET/TEST/R/R_10099.jpg,DATASET/TRAIN/R/R_1441.jpg,0,22.380859375,visually distinct,Distinct contents: tied-back curtains versus pale bottle.
+4649,DATASET/TEST/R/R_10300.jpg,DATASET/TRAIN/R/R_6346.jpg,2,22.5146484375,visually distinct,Distinct contents: curtains versus envelope.
+1654,DATASET/TEST/R/R_10289.jpg,DATASET/TRAIN/R/R_5210.jpg,4,23.15364646911621,visually distinct,Distinct contents: curtain versus four jars.
+4861,DATASET/TEST/O/O_13823.jpg,DATASET/TRAIN/O/O_4658.jpg,1,23.34016990661621,matching composition,"Same vegetable-basket photograph and object arrangement, with crop/rendering difference."
+4534,DATASET/TEST/R/R_11077.jpg,DATASET/TRAIN/R/R_1677.jpg,4,24.84440040588379,visually distinct,Tissue-paper package versus beverage can.
+1230,DATASET/TEST/R/R_10470.jpg,DATASET/TRAIN/R/R_3897.jpg,4,24.84700584411621,visually distinct,Red drink tumbler versus green glass bottle.
+2759,DATASET/TEST/R/R_10176.jpg,DATASET/TRAIN/R/R_1441.jpg,1,24.86197853088379,visually distinct,Window curtains versus plastic bottle.
+2135,DATASET/TEST/R/R_10317.jpg,DATASET/TRAIN/R/R_1441.jpg,0,26.95149803161621,visually distinct,Window curtains versus plastic bottle.
+1810,DATASET/TEST/R/R_10296.jpg,DATASET/TRAIN/R/R_9991.jpg,4,28.10872459411621,visually distinct,Curtains in visibly different window/room arrangements; no repeated source photo established.
+2134,DATASET/TEST/R/R_10285.jpg,DATASET/TRAIN/R/R_1441.jpg,0,28.50032615661621,visually distinct,Window curtains versus plastic bottle.
+4278,DATASET/TEST/R/R_10472.jpg,DATASET/TRAIN/R/R_2523.jpg,3,28.8115234375,visually distinct,Pack of coloured straws versus metal can.
+1535,DATASET/TEST/R/R_10163.jpg,DATASET/TRAIN/R/R_1040.jpg,4,29.4560546875,visually distinct,Window curtains versus two illustrated bottles.
+4522,DATASET/TEST/R/R_10190.jpg,DATASET/TRAIN/R/R_1800.jpg,4,30.96158790588379,visually distinct,Patterned curtains versus orange-drink can.
+2136,DATASET/TEST/R/R_10340.jpg,DATASET/TRAIN/R/R_1441.jpg,0,30.9873046875,visually distinct,Window curtains versus plastic bottle.
+1788,DATASET/TEST/R/R_10299.jpg,DATASET/TRAIN/R/R_1441.jpg,4,31.75162696838379,visually distinct,Window curtains versus plastic bottle.
+2522,DATASET/TEST/R/R_10032.jpg,DATASET/TRAIN/R/R_9999.jpg,1,32.65494918823242,visually distinct,Patterned curtains and narrow window versus grey curtains and panelled door; visibly different geometry.
+1513,DATASET/TEST/R/R_10255.jpg,DATASET/TRAIN/R/R_2023.jpg,2,32.978515625,visually distinct,Window curtains versus metal can.
+1998,DATASET/TEST/R/R_10085.jpg,DATASET/TRAIN/R/R_9999.jpg,3,33.13118362426758,visually distinct,Angled furnished room versus frontal panelled door; different scene.
+2212,DATASET/TEST/R/R_10363.jpg,DATASET/TRAIN/R/R_9999.jpg,0,33.56022262573242,visually distinct,Curtains with outdoor window view versus panelled door; different window/fold geometry.
+1437,DATASET/TEST/R/R_11039.jpg,DATASET/TRAIN/O/O_8910.jpg,3,34.31705856323242,visually distinct,Plain purple texture versus patterned rug.
+2131,DATASET/TEST/R/R_10106.jpg,DATASET/TRAIN/R/R_1441.jpg,0,34.7919921875,visually distinct,Striped curtains versus plastic bottle.
+4480,DATASET/TEST/R/R_11109.jpg,DATASET/TRAIN/R/R_1742.jpg,4,35.1923828125,visually distinct,Patterned tissue-paper package versus soda can.
+4638,DATASET/TEST/R/R_10953.jpg,DATASET/TRAIN/R/R_8111.jpg,4,36.2744140625,visually distinct,Two different printed packages with different layout/content.
+2732,DATASET/TEST/R/R_10330.jpg,DATASET/TRAIN/R/R_2023.jpg,3,36.28157424926758,visually distinct,Curtains and chair versus metal can.
+1702,DATASET/TEST/R/R_10223.jpg,DATASET/TRAIN/R/R_8807.jpg,2,36.96061325073242,visually distinct,Curtains and armchair versus two metal springs.
+2032,DATASET/TEST/R/R_10058.jpg,DATASET/TRAIN/R/R_9999.jpg,3,38.0625,visually distinct,Green curtains and furnished room versus metal can.
+2281,DATASET/TEST/R/R_10049.jpg,DATASET/TRAIN/R/R_1441.jpg,1,38.13932418823242,visually distinct,Window curtains versus plastic bottle.
+1743,DATASET/TEST/R/R_10127.jpg,DATASET/TRAIN/R/R_9999.jpg,4,38.4736328125,visually distinct,Close-up textured curtains versus full grey curtains/door photo.
+2714,DATASET/TEST/R/R_10297.jpg,DATASET/TRAIN/R/R_9999.jpg,3,38.52571487426758,visually distinct,Tied curtains and furnished room versus frontal grey curtains/door.
+4407,DATASET/TEST/R/R_10109.jpg,DATASET/TRAIN/R/R_9999.jpg,2,38.57942581176758,visually distinct,Patterned curtains and window versus grey curtains/door with different geometry.
+2471,DATASET/TEST/R/R_10091.jpg,DATASET/TRAIN/R/R_9999.jpg,4,39.01041793823242,uncertain,Both show a similar panelled door/rod layout; colours and folds differ. Preview does not settle whether this is a recoloured/shared source; retain as uncertain.
+1709,DATASET/TEST/R/R_10270.jpg,DATASET/TRAIN/R/R_9999.jpg,2,39.31510543823242,visually distinct,Brown valanced curtains and room furniture versus grey curtains/door.
+1947,DATASET/TEST/R/R_10172.jpg,DATASET/TRAIN/R/R_9999.jpg,3,39.62923049926758,visually distinct,"Patterned curtains, wall pictures and furniture versus grey curtains/door."
+2345,DATASET/TEST/R/R_10261.jpg,DATASET/TRAIN/R/R_9999.jpg,4,40.02180862426758,visually distinct,"Side window, sofa and orchid versus frontal grey curtains/door."
+2595,DATASET/TEST/R/R_10207.jpg,DATASET/TRAIN/R/R_9999.jpg,3,40.18294143676758,visually distinct,Furnished sitting room and differently framed window versus grey curtains/door.
+2204,DATASET/TEST/R/R_10052.jpg,DATASET/TRAIN/R/R_9999.jpg,0,40.306640625,visually distinct,Green tied curtains and outdoor view versus grey untied curtains/panelled door.
+1294,DATASET/TEST/R/R_10189.jpg,DATASET/TRAIN/R/R_4159.jpg,3,40.66666793823242,visually distinct,Purple curtain texture versus decorated bottle.
+2192,DATASET/TEST/R/R_10114.jpg,DATASET/TRAIN/R/R_9991.jpg,0,41.04655075073242,visually distinct,Dark curtains in wood-panelled setting versus blue curtains in different window/wall setting.
+1675,DATASET/TEST/R/R_10293.jpg,DATASET/TRAIN/R/R_9999.jpg,4,41.17350387573242,visually distinct,Beige curtains/window versus plastic bottle.
+4275,DATASET/TEST/O/O_13233.jpg,DATASET/TRAIN/R/R_9268.jpg,4,41.1806640625,visually distinct,Stock graphic of multiple grains versus four spoons.
+2077,DATASET/TEST/R/R_10887.jpg,DATASET/TRAIN/R/R_1441.jpg,3,41.67936325073242,visually distinct,Coloured tissue-paper package versus plastic bottle.
+2239,DATASET/TEST/R/R_10015.jpg,DATASET/TRAIN/R/R_9999.jpg,2,41.8916015625,visually distinct,Curtains in furnished room with gridded window versus grey curtains/door.
+2405,DATASET/TEST/R/R_10066.jpg,DATASET/TRAIN/R/R_9991.jpg,1,42.16243362426758,visually distinct,Floral curtains and visibly different narrow window versus blue curtains/window.
+4621,DATASET/TEST/R/R_10025.jpg,DATASET/TRAIN/R/R_8625.jpg,2,42.96158981323242,visually distinct,Curtains and dining furniture versus four dark plastic fittings.
+1526,DATASET/TEST/R/R_10038.jpg,DATASET/TRAIN/R/R_2523.jpg,3,44.21744918823242,visually distinct,Curtain/window room photograph versus a metal food can; different depicted objects and composition.
+2568,DATASET/TEST/R/R_10276.jpg,DATASET/TRAIN/R/R_1441.jpg,4,44.34114456176758,visually distinct,Curtain/window room photograph versus a single capped bottle; different depicted objects and composition.
+1547,DATASET/TEST/R/R_10136.jpg,DATASET/TRAIN/R/R_3265.jpg,4,45.7060546875,visually distinct,Curtain/window room photograph versus a printed disposable cup; different depicted objects and composition.
+4514,DATASET/TEST/R/R_10203.jpg,DATASET/TRAIN/R/R_9550.jpg,3,47.86653518676758,visually distinct,Curtain/window room photograph versus two spoons; different depicted objects and composition.
+2685,DATASET/TEST/R/R_10346.jpg,DATASET/TRAIN/R/R_4183.jpg,4,48.5146484375,visually distinct,Curtain/window room photograph versus two beer-bottle product images; different depicted objects and composition.
+2258,DATASET/TEST/R/R_10147.jpg,DATASET/TRAIN/R/R_8807.jpg,4,48.57421875,visually distinct,Curtain/window room photograph versus two metal springs; different depicted objects and composition.
+2447,DATASET/TEST/R/R_10352.jpg,DATASET/TRAIN/R/R_9988.jpg,4,49.57063674926758,visually distinct,"Both depict curtains, but pattern, colour, window framing and room/furniture arrangement differ; no matching scene geometry is apparent."
+2602,DATASET/TEST/R/R_10002.jpg,DATASET/TRAIN/R/R_1922.jpg,2,50.85905075073242,visually distinct,Curtain textile/window photograph versus a can illustration/product rendering; different depicted objects and composition.
+4362,DATASET/TEST/R/R_10333.jpg,DATASET/TRAIN/R/R_9991.jpg,3,51.49186325073242,visually distinct,"Both depict curtains, but panel pattern, rod/trim and window/room framing differ; no matching scene geometry is apparent."
+1395,DATASET/TEST/R/R_10873.jpg,DATASET/TRAIN/O/O_8767.jpg,4,52.28092575073242,visually distinct,Coloured craft sheets with sticks/scissors versus a woven-texture close-up; different depicted content.
+1442,DATASET/TEST/R/R_10057.jpg,DATASET/TRAIN/O/O_8910.jpg,2,52.591796875,visually distinct,Curtains with a fabric inset versus a patterned rug; different depicted content.
+1861,DATASET/TEST/R/R_10286.jpg,DATASET/TRAIN/R/R_9991.jpg,4,54.35481643676758,visually distinct,"Both depict curtains, but the room decor, curtain pattern and window framing differ; no matching scene geometry is apparent."
+4421,DATASET/TEST/O/O_13226.jpg,DATASET/TRAIN/R/R_3798.jpg,3,54.69466018676758,visually distinct,Scoops and rows of dry pulses versus a brown decorative book/texture image; different depicted content.
+4133,DATASET/TEST/R/R_10024.jpg,DATASET/TRAIN/O/O_2707.jpg,4,55.36360549926758,visually distinct,Patterned curtain/window image versus three potted plants; different depicted objects and composition.
+1489,DATASET/TEST/R/R_10028.jpg,DATASET/TRAIN/O/O_10273.jpg,4,56.3623046875,visually distinct,Grey curtains versus two apple halves; different depicted objects and composition.
+2208,DATASET/TEST/R/R_10185.jpg,DATASET/TRAIN/R/R_9999.jpg,0,57.7861328125,visually distinct,"Both depict curtains, but coloured trim, window panes, floor/room composition and curtain folds differ; no matching scene geometry is apparent."
+117,DATASET/TEST/R/R_10547.jpg,DATASET/TRAIN/R/R_2300.jpg,4,58.1015625,visually distinct,White drinking-straw-like objects versus a brown cork/paper-like texture; different depicted content.
+4658,DATASET/TEST/R/R_10324.jpg,DATASET/TRAIN/R/R_8625.jpg,4,58.48469924926758,visually distinct,Red curtains in a room versus black cylindrical mechanical components; different depicted objects and composition.
+1311,DATASET/TEST/R/R_10159.jpg,DATASET/TRAIN/O/O_2973.jpg,3,59.0673828125,visually distinct,Blue striped curtains versus strips of bacon; different depicted content.
+4711,DATASET/TEST/R/R_10825.jpg,DATASET/TRAIN/R/R_6257.jpg,4,62.47395706176758,visually distinct,Packaged tissue wrap versus a round plate with black lettering; different depicted objects and composition.
+2351,DATASET/TEST/R/R_10017.jpg,DATASET/TRAIN/R/R_2465.jpg,4,62.62174606323242,visually distinct,Decorative curtains/window versus a pizza box; different depicted objects and composition.
+1398,DATASET/TEST/R/R_10098.jpg,DATASET/TRAIN/O/O_8752.jpg,4,63.42578125,visually distinct,Curtain/furnished-room scene versus a wood-texture close-up; different depicted content.
+2735,DATASET/TEST/R/R_10010.jpg,DATASET/TRAIN/R/R_9993.jpg,4,66.94857025146484,visually distinct,"Both depict curtains, but sheer versus solid fabric, window framing, folds and room furniture differ; no matching scene geometry is apparent."
+4298,DATASET/TEST/R/R_10500.jpg,DATASET/TRAIN/O/O_8173.jpg,4,75.05045318603516,visually distinct,Coloured drinking straws versus coffee beans and grounds; different depicted content.
+1894,DATASET/TEST/R/R_10050.jpg,DATASET/TRAIN/R/R_9989.jpg,4,78.33951568603516,visually distinct,"Both depict isolated curtain panels, but tieback arrangement, folds, panel shapes and top fittings differ; no matching curtain geometry is apparent."
+2383,DATASET/TEST/R/R_10355.jpg,DATASET/TRAIN/R/R_9993.jpg,4,80.49381256103516,visually distinct,Patterned coloured curtains in a furnished room versus solid grey curtains in a different window/room composition; no matching scene geometry is apparent.
+4844,DATASET/TEST/R/R_10848.jpg,DATASET/TRAIN/R/R_3343.jpg,4,81.01302337646484,visually distinct,Toilet-paper roll and holder versus a printed disposable cup; different depicted objects and composition.
+4879,DATASET/TEST/R/R_10089.jpg,DATASET/TRAIN/R/R_4261.jpg,4,86.98990631103516,visually distinct,Dim curtain/window scene versus a single bottle; different depicted objects and composition.
+4291,DATASET/TEST/R/R_10431.jpg,DATASET/TRAIN/R/R_2114.jpg,3,89.2314453125,visually distinct,Close-up of coloured drinking straws versus a red soda can/product rendering; different depicted content.
+4840,DATASET/TEST/R/R_10946.jpg,DATASET/TRAIN/R/R_4190.jpg,3,89.80208587646484,visually distinct,Four white rectangular containers versus rounded bottles with coloured labels on a blue background; different depicted products and composition.
+2494,DATASET/TEST/R/R_10043.jpg,DATASET/TRAIN/R/R_2581.jpg,4,117.33984375,visually distinct,Red curtain/window scene versus a set of metal cans/lids; different depicted objects and composition.

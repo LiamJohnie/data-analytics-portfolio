@@ -1,0 +1,72 @@
+candidate_id,path_a,partition_a,path_b,partition_b,dhash_distance,thumbnail_mean_absolute_difference,visual_review,screen,global_texture_cosine,quartile_texture_cosine
+4880,DATASET/TRAIN/O/O_5437.jpg,validation,DATASET/TRAIN/O/O_5351.jpg,train,0,0.0738932266831398,matching composition,thumbnail difference,,
+59,DATASET/TRAIN/R/R_3449.jpg,train,DATASET/TRAIN/R/R_3270.jpg,validation,0,0.1276041716337204,matching composition,thumbnail difference,,
+17,DATASET/TRAIN/R/R_9012.jpg,train,DATASET/TRAIN/R/R_8908.jpg,validation,2,0.1787109375,matching composition,thumbnail difference,,
+1393,DATASET/TRAIN/R/R_2298.jpg,validation,DATASET/TRAIN/R/R_2153.jpg,train,0,0.2054036408662796,matching composition,thumbnail difference,,
+2830,DATASET/TRAIN/O/O_633.jpg,validation,DATASET/TRAIN/O/O_10974.jpg,train,0,0.287109375,matching composition,thumbnail difference,,
+1369,DATASET/TRAIN/R/R_9779.jpg,validation,DATASET/TRAIN/R/R_9598.jpg,train,3,0.4049479067325592,matching composition,thumbnail difference,,
+1269,DATASET/TRAIN/R/R_5727.jpg,train,DATASET/TRAIN/R/R_6223.jpg,validation,3,0.5224609375,matching composition,thumbnail difference,,
+4332,DATASET/TRAIN/R/R_3709.jpg,validation,DATASET/TRAIN/R/R_3642.jpg,train,1,0.5465494990348816,matching composition,thumbnail difference,,
+1268,DATASET/TRAIN/R/R_6164.jpg,train,DATASET/TRAIN/R/R_6223.jpg,validation,2,0.5478515625,matching composition,thumbnail difference,,
+2727,DATASET/TRAIN/R/R_7038.jpg,train,DATASET/TRAIN/R/R_2453.jpg,validation,0,0.5787760615348816,matching composition,thumbnail difference,,
+112,DATASET/TEST/O/O_13644.jpg,test,DATASET/TRAIN/O/O_11033.jpg,validation,2,0.6774088740348816,matching composition,thumbnail difference,,
+22,DATASET/TRAIN/R/R_9587.jpg,train,DATASET/TRAIN/R/R_9496.jpg,validation,2,0.8203125,visually distinct,thumbnail difference,,
+4438,DATASET/TRAIN/O/O_8655.jpg,train,DATASET/TRAIN/O/O_8729.jpg,validation,1,0.873046875,matching composition,thumbnail difference,,
+113,DATASET/TRAIN/R/R_3482.jpg,train,DATASET/TRAIN/R/R_3226.jpg,validation,1,0.8929036259651184,matching composition,thumbnail difference,,
+4500,DATASET/TRAIN/O/O_7390.jpg,train,DATASET/TRAIN/O/O_12411.jpg,validation,0,0.8981119990348816,matching composition,thumbnail difference,,
+4288,DATASET/TRAIN/O/O_9127.jpg,train,DATASET/TRAIN/O/O_9112.jpg,validation,0,0.9908854365348816,matching composition,thumbnail difference,,
+1406,DATASET/TRAIN/R/R_6951.jpg,validation,DATASET/TRAIN/R/R_2261.jpg,train,0,1.158203125,matching composition,thumbnail difference,,
+148,DATASET/TRAIN/R/R_9593.jpg,train,DATASET/TRAIN/R/R_9496.jpg,validation,4,1.1656900644302368,visually distinct,thumbnail difference,,
+140,DATASET/TRAIN/R/R_3441.jpg,validation,DATASET/TRAIN/R/R_3468.jpg,train,3,1.2789713144302368,uncertain,thumbnail difference,,
+899,DATASET/TRAIN/R/R_8495.jpg,validation,DATASET/TRAIN/R/R_8422.jpg,train,1,1.4114583730697632,uncertain,thumbnail difference,,
+4437,DATASET/TRAIN/O/O_8729.jpg,validation,DATASET/TRAIN/O/O_8617.jpg,train,3,1.4993489980697632,matching composition,thumbnail difference,,
+521,DATASET/TRAIN/R/R_3293.jpg,validation,DATASET/TRAIN/R/R_3483.jpg,train,2,1.5263671875,uncertain,thumbnail difference,,
+11,DATASET/TEST/R/R_10604.jpg,test,DATASET/TRAIN/R/R_9497.jpg,train,3,1.53515625,visually distinct,thumbnail difference,,
+1372,DATASET/TRAIN/O/O_9585.jpg,validation,DATASET/TRAIN/O/O_7429.jpg,train,0,1.5628255605697632,matching composition,thumbnail difference,,
+122,DATASET/TRAIN/R/R_2241.jpg,train,DATASET/TRAIN/R/R_2300.jpg,validation,4,1.5657552480697632,matching composition,thumbnail difference,,
+4203,DATASET/TRAIN/O/O_9593.jpg,validation,DATASET/TRAIN/O/O_6666.jpg,train,1,1.6077474355697632,matching composition,thumbnail difference,,
+255,DATASET/TRAIN/R/R_8440.jpg,train,DATASET/TRAIN/R/R_8500.jpg,validation,4,1.6741536855697632,visually distinct,thumbnail difference,,
+21,DATASET/TRAIN/R/R_9587.jpg,train,DATASET/TRAIN/R/R_9446.jpg,validation,4,1.7145181894302368,visually distinct,thumbnail difference,,
+4465,DATASET/TRAIN/O/O_750.jpg,train,DATASET/TRAIN/O/O_4309.jpg,validation,0,1.7838541269302368,matching composition,thumbnail difference,,
+149,DATASET/TRAIN/R/R_9593.jpg,train,DATASET/TRAIN/R/R_8500.jpg,validation,3,1.8372396230697632,visually distinct,thumbnail difference,,
+4719,DATASET/TRAIN/O/O_3767.jpg,train,DATASET/TRAIN/O/O_10046.jpg,validation,1,1.86328125,matching composition,thumbnail difference,,
+345,DATASET/TRAIN/R/R_8706.jpg,train,DATASET/TRAIN/R/R_8599.jpg,validation,2,2.1614582538604736,visually distinct,thumbnail difference,,
+3191,DATASET/TRAIN/R/R_8765.jpg,validation,DATASET/TRAIN/R/R_8464.jpg,train,1,2.28515625,visually distinct,thumbnail difference,,
+451,DATASET/TRAIN/R/R_8494.jpg,train,DATASET/TRAIN/R/R_8434.jpg,validation,0,2.318359375,visually distinct,thumbnail difference,,
+296,DATASET/TRAIN/R/R_8602.jpg,validation,DATASET/TRAIN/R/R_8479.jpg,train,2,2.3561198711395264,visually distinct,thumbnail difference,,
+333,DATASET/TRAIN/R/R_8599.jpg,validation,DATASET/TRAIN/R/R_8440.jpg,train,3,2.4036457538604736,visually distinct,thumbnail difference,,
+7,DATASET/TRAIN/R/R_5245.jpg,validation,DATASET/TRAIN/R/R_3274.jpg,train,3,2.4313151836395264,visually distinct,thumbnail difference,,
+3227,DATASET/TRAIN/R/R_9351.jpg,train,DATASET/TRAIN/R/R_9457.jpg,validation,2,2.4404296875,visually distinct,thumbnail difference,,
+365,DATASET/TRAIN/R/R_3275.jpg,train,DATASET/TRAIN/R/R_1550.jpg,validation,4,2.4527995586395264,visually distinct,thumbnail difference,,
+355,DATASET/TRAIN/R/R_8434.jpg,validation,DATASET/TRAIN/R/R_8605.jpg,train,3,2.4951171875,visually distinct,thumbnail difference,,
+145,DATASET/TEST/R/R_10631.jpg,test,DATASET/TRAIN/R/R_9496.jpg,validation,4,2.5563151836395264,visually distinct,thumbnail difference,,
+2789,DATASET/TEST/R/R_10654.jpg,test,DATASET/TRAIN/R/R_9593.jpg,train,4,2.6461589336395264,visually distinct,thumbnail difference,,
+146,DATASET/TRAIN/R/R_9593.jpg,train,DATASET/TEST/R/R_10631.jpg,test,4,2.66015625,visually distinct,thumbnail difference,,
+2790,DATASET/TEST/R/R_10654.jpg,test,DATASET/TRAIN/R/R_8500.jpg,validation,3,2.7620441913604736,visually distinct,thumbnail difference,,
+144,DATASET/TEST/R/R_10631.jpg,test,DATASET/TRAIN/R/R_9587.jpg,train,4,2.7639973163604736,visually distinct,thumbnail difference,,
+151,DATASET/TRAIN/R/R_8507.jpg,train,DATASET/TEST/R/R_10631.jpg,test,4,3.0631511211395264,visually distinct,thumbnail difference,,
+2788,DATASET/TEST/R/R_10654.jpg,test,DATASET/TRAIN/R/R_8438.jpg,train,2,3.5579426288604736,visually distinct,thumbnail difference,,
+383,DATASET/TRAIN/R/R_3275.jpg,train,DATASET/TEST/R/R_10425.jpg,test,3,3.7106120586395264,visually distinct,thumbnail difference,,
+384,DATASET/TRAIN/R/R_3483.jpg,train,DATASET/TEST/R/R_10425.jpg,test,3,3.7809245586395264,visually distinct,thumbnail difference,,
+153,DATASET/TRAIN/R/R_8808.jpg,train,DATASET/TEST/R/R_10631.jpg,test,4,3.9479167461395264,visually distinct,thumbnail difference,,
+382,DATASET/TRAIN/R/R_1087.jpg,validation,DATASET/TEST/R/R_10425.jpg,test,3,3.9931640625,visually distinct,thumbnail difference,,
+277,DATASET/TRAIN/R/R_8529.jpg,train,DATASET/TEST/R/R_10631.jpg,test,3,4.089192867279053,visually distinct,thumbnail difference,,
+2791,DATASET/TEST/R/R_10654.jpg,test,DATASET/TRAIN/R/R_8444.jpg,train,3,4.128255367279053,visually distinct,thumbnail difference,,
+2851,DATASET/TRAIN/R/R_9356.jpg,train,DATASET/TEST/R/R_10631.jpg,test,4,4.291015625,visually distinct,thumbnail difference,,
+325,DATASET/TRAIN/R/R_8599.jpg,validation,DATASET/TEST/R/R_10631.jpg,test,4,4.330403804779053,visually distinct,thumbnail difference,,
+2787,DATASET/TEST/R/R_10654.jpg,test,DATASET/TRAIN/R/R_8808.jpg,train,4,4.3408203125,visually distinct,thumbnail difference,,
+265,DATASET/TRAIN/R/R_8479.jpg,train,DATASET/TEST/R/R_10631.jpg,test,4,4.556314945220947,visually distinct,thumbnail difference,,
+235,DATASET/TEST/R/R_10425.jpg,test,DATASET/TRAIN/R/R_8507.jpg,train,3,4.658854007720947,visually distinct,thumbnail difference,,
+4373,DATASET/TRAIN/O/O_6334.jpg,train,DATASET/TRAIN/O/O_2055.jpg,validation,0,3.0491535663604736,matching composition,texture similarity,0.9960616230964661,0.9933931231498718
+4838,DATASET/TRAIN/O/O_6092.jpg,train,DATASET/TRAIN/O/O_4886.jpg,validation,1,5.227864742279053,matching composition,texture similarity,0.9953135848045349,0.9949856996536255
+4464,DATASET/TRAIN/O/O_19.jpg,train,DATASET/TEST/O/O_13784.jpg,test,0,5.189127445220947,matching composition,texture similarity,0.9950447678565979,0.9952210783958435
+3354,DATASET/TRAIN/R/R_3872.jpg,train,DATASET/TRAIN/R/R_3877.jpg,validation,1,3.1969401836395264,matching composition,texture similarity,0.9762306809425354,0.982278048992157
+2829,DATASET/TRAIN/R/R_6507.jpg,validation,DATASET/TRAIN/R/R_6551.jpg,train,2,3.7864582538604736,uncertain,texture similarity,0.9426273107528687,0.9273190498352051
+4478,DATASET/TRAIN/R/R_6703.jpg,validation,DATASET/TRAIN/R/R_6760.jpg,train,4,10.151692390441895,uncertain,texture similarity,0.9212371706962585,0.8923555016517639
+2786,DATASET/TRAIN/R/R_2180.jpg,train,DATASET/TRAIN/R/R_7034.jpg,validation,3,8.4990234375,visually distinct,texture similarity,0.7460043430328369,0.8716004490852356
+134,DATASET/TRAIN/R/R_3506.jpg,train,DATASET/TRAIN/R/R_3312.jpg,validation,2,4.383138179779053,uncertain,texture similarity,0.8555108308792114,0.833635151386261
+4889,DATASET/TRAIN/O/O_9341.jpg,validation,DATASET/TRAIN/O/O_9266.jpg,train,3,47.845703125,matching composition,texture similarity,0.8320715427398682,0.7628616690635681
+4429,DATASET/TRAIN/R/R_5753.jpg,validation,DATASET/TRAIN/R/R_5713.jpg,train,4,4.961588382720947,matching composition,texture similarity,0.8292057514190674,0.8066529631614685
+35,DATASET/TRAIN/R/R_6599.jpg,validation,DATASET/TRAIN/R/R_6520.jpg,train,1,5.466471195220947,uncertain,texture similarity,0.823853075504303,0.8249049186706543
+1087,DATASET/TRAIN/R/R_1639.jpg,train,DATASET/TRAIN/R/R_1644.jpg,validation,2,31.3115234375,uncertain,texture similarity,0.8245646953582764,0.8218889832496643
+39,DATASET/TRAIN/R/R_6714.jpg,train,DATASET/TRAIN/R/R_6599.jpg,validation,3,27.38606834411621,uncertain,texture similarity,0.805221438407898,0.8101162314414978

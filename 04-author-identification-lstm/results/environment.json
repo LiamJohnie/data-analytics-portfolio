@@ -1,0 +1,10 @@
+{
+  "tensorflow": "2.20.0",
+  "keras": "3.15.1",
+  "pyspark": "4.0.1",
+  "pandas": "2.3.3",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.7.2",
+  "matplotlib": "3.10.7",
+  "python": "3.12.14"
+}

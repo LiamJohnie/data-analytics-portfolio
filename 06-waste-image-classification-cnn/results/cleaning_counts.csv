@@ -1,0 +1,7 @@
+step,remaining_images,excluded_in_step
+Original TRAIN,22564,0
+Exclude conflicting labels,22562,2
+Exclude exact TEST matches,22277,285
+Retain one of other exact copies,22237,40
+Exclude reviewed near/uncertain content,22222,15
+Exclude reviewed cross-partition counterparts,22188,34

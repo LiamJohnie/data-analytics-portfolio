@@ -1,0 +1,152 @@
+[
+  {
+    "path": "datasets/raw/stephen_king/1974 - Carrie.txt",
+    "author": "Stephen King",
+    "book": "Carrie",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "99f2a09ad855f16396c8e85f8231514dd9d5f9079ad31a748ffa1a3cb49264f4",
+    "audited_start": 114,
+    "audited_end": 338584
+  },
+  {
+    "path": "datasets/raw/stephen_king/1975 - Salems Lot.txt",
+    "author": "Stephen King",
+    "book": "Salem's Lot",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "c32aad04bf5a3cfd7106684d457f8b78db5ee7ba1d8adfabed6b2175a1f61e8b",
+    "audited_start": 8065,
+    "audited_end": 851832
+  },
+  {
+    "path": "datasets/raw/stephen_king/1978 - The Shining.txt",
+    "author": "Stephen King",
+    "book": "The Shining",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "cdbe897659a7b972f7eeb649f777cdee6d975e7064b159ea33f065607923689a",
+    "audited_start": 1996,
+    "audited_end": 891860
+  },
+  {
+    "path": "datasets/raw/stephen_king/1979 - The Dead Zone.txt",
+    "author": "Stephen King",
+    "book": "The Dead Zone",
+    "split": "validation",
+    "encoding": "utf-8-sig",
+    "sha256": "4e03326884591660e4274781f782c3a8693fba091774f64789be9b7aa9984dff",
+    "audited_start": 63,
+    "audited_end": 835829
+  },
+  {
+    "path": "datasets/raw/stephen_king/1980 - Firestarter.txt",
+    "author": "Stephen King",
+    "book": "Firestarter",
+    "split": "test",
+    "encoding": "utf-8-sig",
+    "sha256": "e550871aa48190682e48cd5072d3e86c19b644367623f2289fa9d2f6f88c2255",
+    "audited_start": 261,
+    "audited_end": 837504
+  },
+  {
+    "path": "datasets/raw/game_of_thrones/1 - A Game of Thrones.txt",
+    "author": "George R. R. Martin",
+    "book": "A Game of Thrones",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "45a523bfbf731520d7c256fd5777d35f8bbe518112bc26e275891f43993b4190",
+    "audited_start": 79,
+    "audited_end": 1607894
+  },
+  {
+    "path": "datasets/raw/game_of_thrones/2 - A Clash of Kings.txt",
+    "author": "George R. R. Martin",
+    "book": "A Clash of Kings",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "f1af13b832024ae8417397335aa17c341ab2bb4b9607cb21903c9a3544e75566",
+    "audited_start": 78,
+    "audited_end": 1752881
+  },
+  {
+    "path": "datasets/raw/game_of_thrones/3 - A Storm of Swords.txt",
+    "author": "George R. R. Martin",
+    "book": "A Storm of Swords",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "6fa26701a052fd057df9a04e7a0853c6fba6f31cb87e308e6edaddf50332aebd",
+    "audited_start": 946,
+    "audited_end": 2273276
+  },
+  {
+    "path": "datasets/raw/game_of_thrones/4 - A Feast for Crows.txt",
+    "author": "George R. R. Martin",
+    "book": "A Feast for Crows",
+    "split": "validation",
+    "encoding": "cp1252",
+    "sha256": "8dfaa47b47b8364eb2cf764df9f0465c98a5189180c96ffc38476aac55bbd0c0",
+    "audited_start": 133,
+    "audited_end": 1612764
+  },
+  {
+    "path": "datasets/raw/game_of_thrones/5 - A Dance with Dragons.txt",
+    "author": "George R. R. Martin",
+    "book": "A Dance with Dragons",
+    "split": "test",
+    "encoding": "cp1252",
+    "sha256": "ae60d4a3ea866fa09b2f3d7264bb6b1cbcfc481d800090baa1456db7641d93d1",
+    "audited_start": 3788,
+    "audited_end": 2277994
+  },
+  {
+    "path": "datasets/raw/percy_jackson/percy_jackson_book_1.txt",
+    "author": "Rick Riordan",
+    "book": "The Lightning Thief",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "edb473e753342d78177b6ad176f3cf17bc3bd16229c96ebfb9e1fcec2e9b80df",
+    "audited_start": 2952,
+    "audited_end": 484517
+  },
+  {
+    "path": "datasets/raw/percy_jackson/percy_jackson_book_2.txt",
+    "author": "Rick Riordan",
+    "book": "The Sea of Monsters",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "6768550288c5f49f4797f0887ada8ca444e018015a8dfea26696fbf45c037510",
+    "audited_start": 155,
+    "audited_end": 360183
+  },
+  {
+    "path": "datasets/raw/percy_jackson/percy_jackson_book_3.txt",
+    "author": "Rick Riordan",
+    "book": "The Titan's Curse",
+    "split": "train",
+    "encoding": "utf-8-sig",
+    "sha256": "d8eb9a841e8c36e58d82169fa5445e3f8c7d4c43bf5b25be5690231a919b32b3",
+    "audited_start": 116,
+    "audited_end": 401463
+  },
+  {
+    "path": "datasets/raw/percy_jackson/percy_jackson_book_4.txt",
+    "author": "Rick Riordan",
+    "book": "The Battle of the Labyrinth",
+    "split": "validation",
+    "encoding": "utf-8-sig",
+    "sha256": "914630f3d93cf5934153ee447473f4e75a45acbfddea842cf02f65d00ddae41f",
+    "audited_start": 127,
+    "audited_end": 471656
+  },
+  {
+    "path": "datasets/raw/percy_jackson/percy_jackson_book_5.txt",
+    "author": "Rick Riordan",
+    "book": "The Last Olympian",
+    "split": "test",
+    "encoding": "utf-8-sig",
+    "sha256": "ad731f546d2f11c39955b34118fb6307f8eeaf07afa5d5a300aafbd5fa2df18e",
+    "audited_start": 107,
+    "audited_end": 497253
+  }
+]

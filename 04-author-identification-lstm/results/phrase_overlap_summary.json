@@ -1,0 +1,9 @@
+{
+  "span_words": 20,
+  "shared_distinct_spans": 73,
+  "cross_split_pairs": 5,
+  "excluded_test_passages": 4,
+  "remaining_test_passages": 2246,
+  "accuracy": 0.9269813000890472,
+  "macro_f1": 0.927099035105317
+}

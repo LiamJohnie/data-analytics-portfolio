@@ -96,6 +96,54 @@ Skills demonstrated:
 
 ---
 
+### 4. Author Identification with an LSTM
+
+[View project](./04-author-identification-lstm)
+
+A text classification project that predicts which of three authors wrote a passage from a held-out book.
+
+* Used Apache Spark for data quality checks and exploratory analysis across 11,250 passages from 15 books.
+* Split by book to keep each title in one partition and built the vocabulary from training data only.
+* Compared two LSTM models with a TF-IDF logistic regression baseline and checked how shared phrases affected test results.
+
+The selected LSTM reached **92.71% test accuracy** and **0.9272 macro-F1**. The simpler TF-IDF baseline scored higher on the same test set, with **96.27% accuracy** and **0.9626 macro-F1**.
+
+`Python` `PySpark` `TensorFlow` `Keras` `LSTM` `TF-IDF` `Text Classification`
+
+---
+
+### 5. Kindle Bestseller Classification
+
+[View project](./05-kindle-bestseller-classification)
+
+A binary classification project that ranks Kindle listings by their likelihood of carrying the dataset’s recorded bestseller flag.
+
+* Analysed 133,102 listings with Apache Spark and kept records for the same title and author in one partition.
+* Implemented logistic regression from scratch in NumPy and selected the classification threshold on validation data.
+* Compared ranking quality, precision and recall to assess how the model would perform as a screening tool for a rare label.
+
+The held-out ROC AUC was **0.8016** and average precision was **0.0812**. At the selected threshold, the model identified **91 of 446** positive listings, with **20.4% recall** and **10.9% precision**.
+
+`Python` `PySpark` `NumPy` `Logistic Regression` `Group Splitting` `Class Imbalance` `Precision–Recall`
+
+---
+
+### 6. Waste Image Classification with a CNN
+
+[View project](./06-waste-image-classification-cnn)
+
+A computer vision project that classifies waste images labelled organic or recyclable.
+
+* Audited exact and near-duplicate images across partitions to reduce the risk of leakage.
+* Compared two convolutional neural networks and selected the stronger pooling architecture on validation data.
+* Examined class-level errors and identified what a sorting team would need to validate before a pilot.
+
+On **2,513 held-out images**, the selected CNN achieved **89.93% accuracy**, **0.8974 macro-F1** and **85.97% recall** for recyclable images.
+
+`Python` `TensorFlow` `Keras` `CNN` `Computer Vision` `Image Classification` `Leakage Checks`
+
+---
+
 ## Technical Skills Demonstrated
 
 Across these projects I have applied:
@@ -115,6 +163,8 @@ Across these projects I have applied:
 * TF-IDF text representation
 * Topic modelling
 * Sentiment classification
+* Apache Spark for data quality checks and exploratory analysis
+* TensorFlow and Keras for recurrent and convolutional neural networks
 * Model diagnostics and error analysis
 * Translation of analytical findings into business recommendations
 

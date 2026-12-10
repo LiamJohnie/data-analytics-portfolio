@@ -1,0 +1,3 @@
+rule,threshold,records,positive_support,negative_support,tp,fp,tn,fn,predicted_positives,accuracy,positive_precision,positive_recall,positive_f1,false_positive_rate,review_fraction
+Validation F1,0.07543259677165103,26631,453,26178,79,710,25468,374,789,0.959295557808569,0.10012674271229405,0.17439293598233996,0.12721417069243157,0.027122010848804338,0.029627126281401375
+Default diagnostic,0.5,26631,453,26178,0,0,26178,453,0,0.9829897487890052,0.0,0.0,0.0,0.0,0.0

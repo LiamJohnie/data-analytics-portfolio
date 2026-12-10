@@ -1,0 +1,16 @@
+{
+  "creator": "Sashaank Sekar",
+  "title": "Waste Classification data",
+  "dataset_url": "https://www.kaggle.com/datasets/techsash/waste-classification-data",
+  "download_url": "https://api.kaggle.com/v1/datasets/download/techsash/waste-classification-data?datasetVersionNumber=1",
+  "version": 1,
+  "year": 2019,
+  "licence": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "archive": "raw/techsash_waste/waste-classification-data.zip",
+  "archive_bytes": 447914276,
+  "expected_archive_sha256": "e2916687984e1f88e69fb3c1402d555e0d56b6829fbf397a08616f66eb2fad3c",
+  "image_tree": "DATASET/",
+  "original_training_images": 22564,
+  "original_test_images": 2513
+}
